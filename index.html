@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<!--
+  Meu portfólio - Renan Rocha
+  Atividade de Fundamentos da Programação Web (UNINTER)
+  -->
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <!-- configuracoes basicas e meta tags da pagina -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfólio de Renan Rocha - Analista de Suporte / trajetória DevOps & SRE" />
+  <meta name="author" content="Renan Rocha" />
+  <title>Renan Rocha | Portfólio</title>
+
+  <!-- fontes do Google que escolhi pro visual -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- meu css -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+  <!-- ===================== CABEÇALHO ===================== -->
+  <!-- menu do topo, deixei fixo pra aparecer em todas as secoes -->
+  <header class="site-header">
+    <nav class="nav" aria-label="Navegação principal">
+      <!-- meu "logo" em estilo terminal -->
+      <a href="#topo" class="brand">
+        <span class="brand-prompt">~/</span>renan-rocha
+      </a>
+
+      <!-- botao do menu pra quando abre no celular -->
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <!-- os links das secoes -->
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#sobre" class="nav-link">Sobre mim</a></li>
+        <li><a href="#experiencia" class="nav-link">Experiência</a></li>
+        <li><a href="#formacao" class="nav-link">Formação</a></li>
+        <li><a href="#portfolio" class="nav-link">Portfólio</a></li>
+        <li><a href="#contato" class="nav-link">Contato</a></li>
+        <li>
+          <!-- botao pra trocar entre tema claro e escuro -->
+          <button class="theme-toggle" id="themeToggle" aria-label="Alternar tema claro/escuro">
+            <span class="theme-icon" aria-hidden="true">◐</span>
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===================== TOPO ===================== -->
+   <section id="topo" class="hero">
+    <div class="container hero-inner">
+      <p class="eyebrow">// analista de suporte · trajetória devops &amp; sre</p>
+      <h1 class="hero-title">Renan Rocha</h1>
+      <p class="hero-sub">
+        Infraestrutura Linux e Windows, automação e observabilidade.
+        Transformo tarefas repetitivas em scripts e sistemas confiáveis.
+      </p>
+
+      <!-- uma barrinha de status, achei que combinou com a minha area -->
+      <div class="status-bar" role="presentation">
+        <span class="status-item"><i class="dot dot-ok"></i> São Paulo, SP</span>
+        <span class="status-item"><i class="dot dot-warn"></i> Cursando ADS · UNINTER</span>
+      </div>
+
+      <div class="hero-actions">
+        <a href="#portfolio" class="btn btn-primary">Ver projetos</a>
+        <a href="#contato" class="btn btn-ghost">Entrar em contato</a>
+      </div>
+    </div>
+  </section>
+
+  <main>
+
+    <!-- ===================== SEÇÃO 1: SOBRE MIM ===================== -->
+    <section id="sobre" class="section">
+      <div class="container">
+        <p class="section-eyebrow">01 — sobre</p>
+        <h2 class="section-title">Sobre mim</h2>
+
+        <div class="grid-2">
+          <div>
+            <p class="lead">
+              Sou Analista de Suporte Pleno, atuando na sustentação de
+              infraestrutura crítica (servidores Linux e Windows). No dia a dia
+              lido com Docker, monitoramento, redes e automação de processos.
+            </p>
+            <p>
+              Estou direcionando minha carreira para DevOps e SRE: aplico
+              automação, integração contínua (CI/CD) e práticas de
+              observabilidade para deixar a infraestrutura mais estável e
+              previsível. Gosto de resolver problemas na raiz e deixar tudo
+              documentado e reproduzível.
+            </p>
+
+            <!-- meu lado de fora do trabalho -->
+            <h3 class="mini-title">Quando não estou no pc</h3>
+            <ul class="tag-list">
+              <li>Futebol (assistir e jogar)</li>
+              <li>Animes</li>
+              <li>Games</li>
+              <li>Academia</li>
+              <li>Criação de conteúdo com IA</li>
+              <li>Tempo com a família</li>
+            </ul>
+          </div>
+
+          <!-- card do lado com as tecnologias que uso -->
+          <aside class="card stack-card">
+            <p class="card-label">// stack atual</p>
+            <ul class="stack-list">
+              <li>Linux (Oracle Linux / RHEL)</li>
+              <li>Windows Server</li>
+              <li>Docker &amp; Portainer</li>
+              <li>Zabbix · Monitoramento</li>
+              <li>Shell Script &amp; PowerShell</li>
+              <li>Azure Arc</li>
+            </ul>
+            <p class="card-label">// estudando</p>
+            <ul class="stack-list muted">
+              <li>Administração avançada de Linux (RHEL)</li>
+              <li>CI/CD (integração e entrega contínua)</li>
+              <li>Criação de conteúdo com IA</li>
+              <li>Geração de imagem e vídeo com IA</li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SEÇÃO 2: EXPERIÊNCIA ===================== -->
+    <!-- minha trajetoria profissional, do emprego atual pro mais antigo -->
+    <section id="experiencia" class="section section-alt">
+      <div class="container">
+        <p class="section-eyebrow">02 — experiência</p>
+        <h2 class="section-title">Experiência</h2>
+
+        <div class="timeline">
+          <article class="timeline-item">
+            <span class="timeline-date">2025 — atual</span>
+            <h3>Analista de Suporte Pleno · Service IT</h3>
+            <p>Alocado prestando serviço ao Sem Parar, atuando em incidentes e
+               solicitações de suporte.</p>
+          </article>
+
+          <article class="timeline-item">
+            <span class="timeline-date">2022 — 2025</span>
+            <h3>Analista de Suporte Pleno · Nava</h3>
+            <p>Suporte aos produtos do cliente Sem Parar via Service Now,
+               tratando chamados e validando serviços.</p>
+          </article>
+
+          <article class="timeline-item">
+            <span class="timeline-date">2021 — 2022</span>
+            <h3>Auxiliar Logístico · Ambev</h3>
+            <p>Conferência e separação de pedidos, controle de qualidade e
+               organização de estoque.</p>
+          </article>
+
+          <article class="timeline-item">
+            <span class="timeline-date">2019 — 2021</span>
+            <h3>Analista de Suporte · Algar Tech</h3>
+            <p>Suporte ao usuário, instalação e configuração de sistemas,
+               backups e atendimento remoto.</p>
+          </article>
+
+          <article class="timeline-item">
+            <span class="timeline-date">2016 — 2019</span>
+            <h3>Analista de Suporte (Trainee) · Strati</h3>
+            <p>Suporte a sistemas (AD, SAP, TOTVS, RM), reset de senhas e
+               gerenciamento de filas de chamados.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SEÇÃO 3: FORMAÇÃO ===================== -->
+    <section id="formacao" class="section">
+      <div class="container">
+        <p class="section-eyebrow">03 — formação</p>
+        <h2 class="section-title">Formação</h2>
+
+        <!-- minha trajetoria de estudos, do mais recente pro mais antigo -->
+        <div class="timeline">
+          <article class="timeline-item">
+            <span class="timeline-date">Em andamento</span>
+            <h3>Análise e Desenvolvimento de Sistemas</h3>
+            <p>UNINTER — Graduação tecnológica (Univirtus).</p>
+          </article>
+
+          <article class="timeline-item">
+            <span class="timeline-date">Concluído</span>
+            <h3>Técnico em Informática</h3>
+            <p>Senac SP — Unidade Itaquera.</p>
+          </article>
+
+          <article class="timeline-item">
+            <span class="timeline-date">Concluído</span>
+            <h3>Ensino Médio</h3>
+          </article>
+        </div>
+
+        <div class="mt">
+          <!-- idiomas -->
+          <div class="card" style="max-width: 440px;">
+            <p class="card-label">// idiomas</p>
+            <ul class="bar-list">
+              <li>
+                <span>Português</span>
+                <span class="bar"><span class="bar-fill" style="width:100%"></span></span>
+                <small>Nativo</small>
+              </li>
+              <li>
+                <span>Inglês</span>
+                <span class="bar"><span class="bar-fill" style="width:30%"></span></span>
+                <small>Básico</small>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SEÇÃO 4: PORTFÓLIO ===================== -->
+    <section id="portfolio" class="section section-alt">
+      <div class="container">
+        <p class="section-eyebrow">04 — projetos</p>
+        <h2 class="section-title">Portfólio</h2>
+        <p class="lead">Alguns trabalhos que já desenvolvi.</p>
+
+        <div class="project-grid">
+          <!-- projeto 1: um site sobre Curitiba que fiz -->
+          <article class="project-card">
+            <p class="project-tag">html · css · javascript</p>
+            <h3>Site Curitiba</h3>
+            <p>Site sobre a cidade de Curitiba, com seção de apresentação e uma
+               galeria de fotos em carrossel. Roda direto no navegador.</p>
+            <a href="https://renanesrocha.github.io/fds.uninter/" target="_blank" rel="noopener" class="project-link">Abrir o site →</a>
+          </article>
+
+          <!-- projeto 2: uma landing page de moveis sob medida -->
+          <article class="project-card">
+            <p class="project-tag">html · css</p>
+            <h3>Móveis Customizados</h3>
+            <p>Landing page de uma marca de móveis sob medida, com apresentação
+               da proposta e links de contato. Roda direto no navegador.</p>
+            <a href="https://renanesrocha.github.io/MeuPrimeiroProjeto/" target="_blank" rel="noopener" class="project-link">Abrir o site →</a>
+          </article>
+
+          <!-- projeto 3: meu timer de treino com tempos editaveis -->
+          <article class="project-card">
+            <p class="project-tag">html · css · javascript</p>
+            <h3>Interval Timer</h3>
+            <p>Timer de intervalos com tempos de exercício e descanso editáveis,
+               cronômetro circular e contador de rodadas. Roda direto no navegador.</p>
+            <a href="https://renanesrocha.github.io/interval-timer/" target="_blank" rel="noopener" class="project-link">Abrir o app →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SEÇÃO 5: CONTATO ===================== -->
+    <section id="contato" class="section">
+      <div class="container">
+        <p class="section-eyebrow">05 — contato</p>
+        <h2 class="section-title">Contato</h2>
+        <p class="lead">Vamos conversar. Preencha o formulário abaixo.</p>
+
+        <div class="grid-2">
+          <!-- formulario de contato, a validacao fica toda no javascript -->
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="field">
+              <label for="nome">Nome</label>
+              <input type="text" id="nome" name="nome" placeholder="Seu nome" />
+              <small class="error-msg" id="erroNome"></small>
+            </div>
+
+            <div class="field">
+              <label for="email">E-mail</label>
+              <input type="email" id="email" name="email" placeholder="voce@exemplo.com" />
+              <small class="error-msg" id="erroEmail"></small>
+            </div>
+
+            <div class="field">
+              <label for="mensagem">Mensagem</label>
+              <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem..."></textarea>
+              <small class="error-msg" id="erroMensagem"></small>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Enviar mensagem</button>
+          </form>
+
+          <!-- meus contatos -->
+          <aside class="card contact-card">
+            <p class="card-label">// canais</p>
+            <ul class="contact-list">
+              <li><span>E-mail</span><a href="mailto:renanrocha_sp@outlook.com">renanrocha_sp@outlook.com</a></li>
+              <li><span>GitHub</span><a href="https://github.com/RenanesRocha" target="_blank" rel="noopener">@RenanesRocha</a></li>
+              <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/renan-rocha-6019b0119/" target="_blank" rel="noopener">Renan Rocha</a></li>
+              <li><span>Local</span><span>São Paulo, SP — Brasil</span></li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== RODAPÉ ===================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="ano"></span> Renan Rocha — Portfólio desenvolvido para a Atividade Prática de Fundamentos da Programação Web.</p>
+    </div>
+  </footer>
+
+  <!-- janelinha de confirmacao que aparece depois de enviar o form -->
+  <div class="modal-overlay" id="modalOverlay" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitulo">
+      <p class="modal-check">✓</p>
+      <h3 id="modalTitulo">Mensagem enviada com sucesso!</h3>
+      <p>Obrigado pelo contato. Retornarei em breve.</p>
+      <button class="btn btn-primary" id="modalClose">Fechar</button>
+    </div>
+  </div>
+
+  <!-- meu javascript -->
+  <script src="js/script.js"></script>
+</body>
+</html>
